@@ -1,3 +1,5 @@
+"use client";
+
 const metrics = [
   { label: "Organic traffic", value: "—", change: "Connect Google Search Console" },
   { label: "Keywords tracked", value: "0", change: "Add your first project" },
